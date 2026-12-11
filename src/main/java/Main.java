@@ -139,6 +139,7 @@ public class Main {
                         limpiar();
                         if (opcionSalir == 1) {
                             sesionIniciada = false;
+                            mostrarEstadisticasDia();
                         }
                     } while (opcionSalir<1 || opcionSalir>2);
                     break;
