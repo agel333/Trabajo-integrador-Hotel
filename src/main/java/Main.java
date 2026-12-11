@@ -1,17 +1,3 @@
-/*
->>>> ANOTAR TODO LO QUE FALTE ANTES DE GUARDAR Y ENVIAR EL CODIGO A OTRA PERSONA <<<<
-
-NOTAS:
-- [HECHO] falta almacenar el saldo de los servicios al crear una reservacion
-- [HECHO] falta "mostra lista de reservaciones" en gestion de reservaciones
-- [HECHO] falta calculo de precios
-- [HECHO] falta definir como vamos a mostrar el mapa. En forma de matriz o con dibujo ascii
-- permititir remover seleccion de servicios al crear reservacion
-- Se pueden crear dos servicios iguales y no deberia :)
-- Agregar servicio no encontrado al borrarlo. Tambien informar que el servicio permanecera activo en las reservaciones que ya lo contrataron
-- Corregir valores negativos
-*/
-
 import java.util.Scanner;
 
 public class Main {
